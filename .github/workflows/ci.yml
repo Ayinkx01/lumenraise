@@ -45,7 +45,9 @@ jobs:
       - uses: actions/checkout@v4
 
       # rustc newer than ~1.81 (E0512 transmute size mismatch).
-      - uses: dtolnay/rust-toolchain@stable
+      # Pinned: contract/Cargo.lock is resolved so every dependency builds on this toolchain.
+      # Newer soroban releases pull crates that need a newer cargo, older toolchains cannot.
+      - uses: dtolnay/rust-toolchain@1.80.1
         with:
           targets: wasm32-unknown-unknown
           components: rustfmt, clippy
