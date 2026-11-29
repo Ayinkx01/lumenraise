@@ -44,9 +44,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Pinned: soroban-env-host 21 pulls ethnum 1.5.0, which does not compile on
       # rustc newer than ~1.81 (E0512 transmute size mismatch).
-      - uses: dtolnay/rust-toolchain@1.80.1
+      - uses: dtolnay/rust-toolchain@stable
         with:
           targets: wasm32-unknown-unknown
           components: rustfmt, clippy
