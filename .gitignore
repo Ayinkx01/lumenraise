@@ -29,9 +29,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Package locks (keep package.json, ignore locks for this project)
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
 
 # ===== FRONTEND BUILD =====
 # Build outputs
